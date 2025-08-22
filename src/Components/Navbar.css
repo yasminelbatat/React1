@@ -1,0 +1,22 @@
+.bg-light {
+    --bs-bg-opacity: 1;
+    background-color:  #2C3E50 !important;
+}
+nav{
+    height: 140px;
+}
+.nav-link{
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+.navbar-nav {
+    --bs-nav-link-color: white;
+    --bs-nav-link-hover-color: white;
+}
+.nav-link.active {
+    background-color: #1ABC9C;
+    color: white !important;
+    border-radius: 5px;
+    padding: 8px 15px;
+}

@@ -1,0 +1,26 @@
+.footer1{
+    background-color: #2C3E50;
+    padding: 20px 0;
+}
+.card{
+    background-color: transparent !important;
+    border: transparent;
+    color: white;
+    padding: 0 15px ;
+}
+h5{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+p{
+    font-size: 20px;
+    text-align: center;
+}
+.footer2{
+    background-color: #1A252F;
+}
+.footer2 p{
+    text-align: center;
+    font-size: 20px;
+}

@@ -1,0 +1,13 @@
+.mainpg{
+    padding: 20px 0;
+}
+.line {
+    flex: 1;
+    max-width: 100px;
+    height: 3px;
+    background: white; 
+}
+.mainpg{
+    background-color: #1ABC9C;
+    height: 550px;
+}

@@ -1,0 +1,40 @@
+.porto{
+    background-color: white;
+}
+.lines{
+    background-color: #2C3E50;
+}
+h1{
+    color: #2C3E50;
+}
+.card {
+    position: relative;
+    overflow: hidden; 
+    cursor: pointer;
+}
+.card img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s;
+}
+.card:hover .layer {
+    opacity: 1;
+}
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(116, 245, 185, 0.68);
+    opacity: 0;
+    transition: opacity 0.5s;
+    display: flex;
+    justify-content: center; 
+    align-items: center;  
+    
+}
+.layer-icon {
+    transition: transform 0.5s;
+    width: 100px;
+}

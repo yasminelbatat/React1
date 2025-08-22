@@ -1,0 +1,39 @@
+.contact{
+    background-color: white;
+}
+h1{
+    color:#2C3E50;
+}
+.lines{
+    flex: 1;
+    max-width: 100px;
+    height: 3px;
+    background-color:#2C3E50;
+}
+.custom-input {
+    border: none;                
+    border-bottom: 2px solid rgb(204, 204, 204); 
+    border-radius: 0;          
+    background-color: transparent; 
+    outline: none;               
+    padding: 5px 0;     
+    font-size: 20px;        
+}
+.custom-input:focus {
+    border-bottom-color: rgb(204, 204, 204); 
+    box-shadow: none;              
+}
+.container{
+    width: 50%;
+}
+.btn-primary {
+    --bs-btn-bg: #1ABC9C;
+    --bs-btn-border-color: #1ABC9C;
+    --bs-btn-hover-bg: #1ABC9C;
+    --bs-btn-hover-border-color: #1ABC9C;
+    --bs-btn-active-bg: #1ABC9C;
+    --bs-btn-active-border-color: #1ABC9C;
+    --bs-btn-disabled-bg: #1ABC9C;
+    --bs-btn-disabled-border-color: #1ABC9C;
+    font-size: 20px;
+}
